@@ -1,0 +1,23 @@
+{
+  "name": "mia-creator-library",
+  "description": "Claude Code skills for making short-form content (Chinese-first): talking-head shorts editing and Xiaohongshu research",
+  "owner": { "name": "Mia Jia", "url": "https://github.com/MIAJIA" },
+  "plugins": [
+    {
+      "name": "talking-head-shorts",
+      "source": "./talking-head-shorts",
+      "description": "把手机录的口播剪成 1–3 分钟竖版短视频：去口水词、删旁人提问、黄字重点词字幕、宋体巨字、玻璃卡 B-roll。需要 Apple 芯片的 Mac，第一次用先跑 setup.sh",
+      "version": "0.1.1",
+      "license": "MIT",
+      "keywords": ["video", "shorts", "talking-head", "口播", "剪辑"]
+    },
+    {
+      "name": "xiaohongshu-reverse-engineering",
+      "source": "./xiaohongshu-reverse-engineering",
+      "description": "标题和首图定之前，只读地查小红书近 30 天的热门写法，给出标题、首图大字、标签、描述的候选。要用你自己登录着小红书的 Chrome，有被平台标记的风险",
+      "version": "0.1.1",
+      "license": "MIT",
+      "keywords": ["xiaohongshu", "rednote", "小红书", "research", "titles"]
+    }
+  ]
+}

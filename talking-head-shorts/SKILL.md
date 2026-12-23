@@ -5,7 +5,7 @@ description: 把一条手机录的口播（一个人对着镜头讲，旁边可�
 
 # 口播短视频剪辑
 
-Mia Creator Library 公开版 v0.1.0（2026-12-22）。只在 Apple 芯片的 Mac 上跑过。
+Mia Creator Library 公开版 v0.1.1（2026-12-23）。只在 Apple 芯片的 Mac 上跑过。
 
 ## 做出来是什么样
 

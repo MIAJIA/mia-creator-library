@@ -3,7 +3,7 @@
 做内容用的 Claude Code skills，公开版。作者在自己的小红书账号上实际用过以后，去掉私人信息整理出来。
 *Claude Code skills for making short-form content (Chinese-first). Cleaned public versions of skills the author uses daily.*
 
-版本 v0.1.0（2026-12-22）
+版本 v0.1.1（2026-12-23）
 
 | skill | 做什么 | 要什么 |
 |---|---|---|
@@ -14,14 +14,27 @@
 
 ## 怎么装
 
+**用 Claude Code（推荐）**：在终端里跑
+
+```bash
+claude plugin marketplace add MIAJIA/mia-creator-library
+claude plugin install talking-head-shorts@mia-creator-library
+claude plugin install xiaohongshu-reverse-engineering@mia-creator-library
+```
+
+装好以后，第一次剪口播时 Claude 会照 SKILL.md 先跑一次 `setup.sh`（编三个本机小工具、装 puppeteer-core）。
+
+**用 Codex**：把两个文件夹复制到 `~/.agents/skills/`。**用 Cursor**：放进项目里的 `.cursor/skills/`。也可以直接复制到 `~/.claude/skills/`：
+
 ```bash
 git clone https://github.com/MIAJIA/mia-creator-library.git
-cp -R mia-creator-library/talking-head-shorts ~/.claude/skills/
-cp -R mia-creator-library/xiaohongshu-reverse-engineering ~/.claude/skills/
+cp -R mia-creator-library/talking-head-shorts mia-creator-library/xiaohongshu-reverse-engineering ~/.claude/skills/
 ~/.claude/skills/talking-head-shorts/setup.sh
 ```
 
-然后在 Claude Code 里说「帮我把这条口播剪成短视频」，或者「这条小红书的标题和首图怎么起，帮我调研一下」。
+然后说「帮我把这条口播剪成短视频」，或者「这条小红书的标题和首图怎么起，帮我调研一下」。
+
+给 coding agent 的说明在 [AGENTS.md](AGENTS.md)（Claude Code 通过 CLAUDE.md 读到它）。
 
 ## 没带进来的
 
